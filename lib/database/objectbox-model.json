@@ -1,0 +1,67 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:8447935118935175209",
+      "lastPropertyId": "8:2093938632833302596",
+      "name": "Habito",
+      "properties": [
+        {
+          "id": "1:5819627498299976789",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:1970944709298938802",
+          "name": "nome",
+          "type": 9
+        },
+        {
+          "id": "3:803461805547046443",
+          "name": "iniciarData",
+          "type": 10
+        },
+        {
+          "id": "4:5202122249859416794",
+          "name": "ultimoCheck",
+          "type": 10
+        },
+        {
+          "id": "5:8742704364372955943",
+          "name": "streakDias",
+          "type": 6
+        },
+        {
+          "id": "6:2905722306152916023",
+          "name": "recordeDias",
+          "type": 6
+        },
+        {
+          "id": "7:5576410391216160781",
+          "name": "minutosSemAcidente",
+          "type": 6
+        },
+        {
+          "id": "8:2093938632833302596",
+          "name": "recordeMinutos",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:8447935118935175209",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
